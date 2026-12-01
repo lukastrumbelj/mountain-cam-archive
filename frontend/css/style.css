@@ -63,3 +63,4 @@ input[type=range] { flex: 1; min-width: 160px; padding: 0; }
 .wx-empty { padding: 40px 16px; text-align: center; }
 .wx-source { margin-top: 20px; }
 .wx-source a { text-decoration: underline; }
+.help a { text-decoration: underline; color: var(--accent); }
