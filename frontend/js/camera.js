@@ -120,6 +120,11 @@ try {
   document.title = `${cam.name} – arhiv`;
   $("#title").textContent = cam.name;
   $("#sub").textContent = `${cam.location || ""} · zadnji zajem ${fmtDateTime(cam.last_success_utc)}`;
+  if (/^https?:\/\//.test(cam.url || "")) {  // povezava na izvirno stran kamere
+    $("#source").replaceChildren("Izvor kamere: ", el("a", {
+      href: cam.url, target: "_blank", rel: "noopener noreferrer", textContent: new URL(cam.url).hostname,
+    }));
+  }
   const h = health(cam);
   $("#badge").replaceChildren(el("span", { className: `badge ${h.key}`, textContent: h.label }));
   if (cam.status === "error" && cam.error) {
