@@ -47,8 +47,7 @@ HARD_SKIP = ("whatsupcams", "youtube", "youtu.be")  # slike teh gostiteljev so l
 NEVER = ("youtube", "youtu.be")                      # YouTube: pogoji prepovedujejo samodejni dostop
 # WhatsUpCams: samo z --allow-whatsupcams (pisno dovoljenje WhatsUpCams; hrani ga in preveri obseg).
 WUC_EXTRA = {"provider": "whatsupcams",
-             "notice": "Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka. "
-                       "Slike so objavljene z dovoljenjem WhatsUpCams."}
+             "notice": "Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka."}
 AD_HOSTS = ("doubleclick", "googlesyndication", "googletagmanager", "google.com", "gstatic", "facebook",
             "twitter", "addthis", "hribi.net")
 CAM_RE = re.compile(r"/spletna_kamera/([^/?#]+)/(\d+)")
@@ -134,6 +133,8 @@ def wuc_widget(html: str, base: str) -> dict | None:
         return None
     a = w.select_one(".play a[href]")
     page = urljoin(base, a["href"]) if a and urlparse(urljoin(base, a["href"])).netloc.lower().endswith("whatsupcams.com") else None
+    if page and "/undefined" in page:  # WhatsUpCams včasih vrne pokvarjeno pot: raje widget
+        page = None
     return {"snapshot": snap, "page": page}
 
 

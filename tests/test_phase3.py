@@ -85,7 +85,7 @@ def test_notice_in_status_and_browser_limit():
     jpg = __import__("io").BytesIO()
     __import__("PIL.Image", fromlist=["Image"]).effect_noise((300, 200), 80).convert("RGB").save(jpg, "JPEG")
     cams = [Camera(f"v{i}", "V", "x, Julijske Alpe", f"https://w{i}.si/p", "video", selector="video",
-                   extra={"notice": "Premična kamera"}) for i in range(8)]
+                   extra={"notice": "Možnost premične kamere"}) for i in range(8)]
     cams.append(Camera("d1", "D", "x", "https://d.si/p", "direct", image_url="https://d.si/i.jpg"))
     live, peak, lock = [0], [0], threading.Lock()
 

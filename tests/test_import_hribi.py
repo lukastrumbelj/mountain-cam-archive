@@ -71,7 +71,7 @@ def test_whatsupcams_only_with_permission_flag():
     c = Camera("vogel-16-wuc", "Vogel (WhatsUpCams)", "Bohinj, Julijske Alpe", p["players"][0], "video",
                selector="video", wait_seconds=8, extra=dict(WUC_EXTRA))
     b = to_block(c)
-    assert b["mode"] == "video" and b["extra"]["provider"] == "whatsupcams" and "Premična" in b["extra"]["notice"]
+    assert b["mode"] == "video" and b["extra"]["provider"] == "whatsupcams" and "premične kamere" in b["extra"]["notice"]
 
 
 def test_wuc_widget_snapshot_from_real_structure():
@@ -89,3 +89,10 @@ def test_wuc_widget_snapshot_from_real_structure():
     assert wuc_widget("<html></html>", w) is None
     # slika na tujem gostitelju se ne sprejme
     assert wuc_widget('<div id="wuc-player-wrapper" style="background-image:url(https://evil.example/x.jpg)"></div>', w) is None
+
+
+def test_wuc_widget_ignores_broken_undefined_page_link():
+    from import_hribi import wuc_widget
+    html = ('<div id="wuc-player-wrapper" style="background-image: url(\'https://cdn.whatsupcams.com/snapshot/si_x.jpg\');">'
+            '<div class="play"><a href="https://www.whatsupcams.com/en/webcams/undefined/undefined/undefined/x/"></a></div></div>')
+    assert wuc_widget(html, "https://www.whatsupcams.com/wgt/si_x?hribi.net")["page"] is None

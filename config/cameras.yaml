@@ -1648,8 +1648,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: bovec-1317-wuc
     name: Bovec (WhatsUpCams)
@@ -1661,8 +1660,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: cezsoca-4951-wuc
     name: Čezsoča (WhatsUpCams)
@@ -1674,8 +1672,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: erjavceva-koca-na-vrsicu-4354-wuc-1
     name: Erjavčeva koča na Vršiču (WhatsUpCams 1)
@@ -1687,8 +1684,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: erjavceva-koca-na-vrsicu-4354-wuc-2
     name: Erjavčeva koča na Vršiču (WhatsUpCams 2)
@@ -1700,8 +1696,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: gozd-martuljek-5472-wuc
     name: Gozd - Martuljek (WhatsUpCams)
@@ -1713,8 +1708,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: italijanska-kostnica-nad-kobaridom-4952-wuc
     name: Italijanska kostnica nad Kobaridom (WhatsUpCams)
@@ -1726,8 +1720,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: jezero-jasna-3352-wuc
     name: Jezero Jasna (WhatsUpCams)
@@ -1739,8 +1732,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: kanin-3-wuc-1
     name: Kanin (WhatsUpCams 1)
@@ -1752,8 +1744,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: kanin-3-wuc-2
     name: Kanin (WhatsUpCams 2)
@@ -1765,8 +1756,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: kobarid-500-wuc-1
     name: Kobarid (WhatsUpCams 1)
@@ -1778,8 +1768,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: kobarid-500-wuc-2
     name: Kobarid (WhatsUpCams 2)
@@ -1791,8 +1780,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: kobla-623-wuc
     name: Kobla (WhatsUpCams)
@@ -1804,8 +1792,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: koca-na-planini-kuhinja-3576-wuc
     name: Koča na planini Kuhinja (WhatsUpCams)
@@ -1817,8 +1804,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: koca-na-planini-razor-5016-wuc-1
     name: Koča na planini Razor (WhatsUpCams 1)
@@ -1830,8 +1816,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: koca-na-planini-razor-5016-wuc-2
     name: Koča na planini Razor (WhatsUpCams 2)
@@ -1843,8 +1828,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: kranjska-gora-7-wuc-1
     name: Kranjska Gora (WhatsUpCams 1)
@@ -1856,8 +1840,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: kranjska-gora-7-wuc-2
     name: Kranjska Gora (WhatsUpCams 2)
@@ -1869,21 +1852,19 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: kranjska-gora-7-wuc-3
     name: Kranjska Gora (WhatsUpCams 3)
     location: Kranjska Gora, Julijske Alpe
-    url: https://www.whatsupcams.com/en/webcams/undefined/undefined/undefined/bike-park-kranjska-gora/
+    url: https://www.whatsupcams.com/wgt/si_kranjskagora6?hribi.net
     mode: direct
     image_url: https://cdn.whatsupcams.com/snapshot/si_kranjskagora6.jpg
     wait_seconds: 0
     active: false
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: kranjska-gora-7-wuc-4
     name: Kranjska Gora (WhatsUpCams 4)
@@ -1895,8 +1876,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: kranjska-gora-7-wuc-5
     name: Kranjska Gora (WhatsUpCams 5)
@@ -1908,8 +1888,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: kranjska-gora-7-wuc-6
     name: Kranjska Gora (WhatsUpCams 6)
@@ -1921,8 +1900,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: kranjska-gora-brsnina-5250-wuc
     name: Kranjska Gora  (Brsnina) (WhatsUpCams)
@@ -1934,8 +1912,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: kranjska-gora-velika-dolina-5249-wuc
     name: Kranjska Gora  (Velika Dolina) (WhatsUpCams)
@@ -1947,8 +1924,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: kranjska-gora-podkoren-vrtljiva-kamera-3351-wuc
     name: Kranjska Gora (Podkoren (vrtljiva kamera)) (WhatsUpCams)
@@ -1960,8 +1936,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: kranjska-gora-podkoren-2184-wuc-2
     name: Kranjska Gora (Podkoren) (WhatsUpCams 2)
@@ -1973,8 +1948,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: kranjska-gora-vrtljiva-kamera-3349-wuc
     name: Kranjska Gora (vrtljiva kamera) (WhatsUpCams)
@@ -1986,8 +1960,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: letalisce-bovec-4959-wuc-1
     name: Letališče Bovec (WhatsUpCams 1)
@@ -1999,8 +1972,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: letalisce-bovec-4959-wuc-2
     name: Letališče Bovec (WhatsUpCams 2)
@@ -2012,8 +1984,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: log-pod-mangartom-4311-wuc
     name: Log pod Mangartom (WhatsUpCams)
@@ -2025,8 +1996,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: matajur-1687-wuc
     name: Matajur (WhatsUpCams)
@@ -2038,8 +2008,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: most-na-soci-1677-wuc
     name: Most na Soči (WhatsUpCams)
@@ -2051,8 +2020,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: pokljuka-1700-wuc
     name: Pokljuka (WhatsUpCams)
@@ -2064,8 +2032,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: smucisce-kozji-hrbet-5751-wuc
     name: Smučišče Kozji hrbet (WhatsUpCams)
@@ -2077,8 +2044,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: soriska-planina-288-wuc-1
     name: Soriška planina (WhatsUpCams 1)
@@ -2090,8 +2056,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: soriska-planina-288-wuc-2
     name: Soriška planina (WhatsUpCams 2)
@@ -2103,8 +2068,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: soriska-planina-288-wuc-3
     name: Soriška planina (WhatsUpCams 3)
@@ -2116,8 +2080,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: stol-kobariski-1881-wuc
     name: Stol (Kobariški) (WhatsUpCams)
@@ -2129,8 +2092,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: tolmin-1775-wuc
     name: Tolmin (WhatsUpCams)
@@ -2142,8 +2104,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: trenta-1729-wuc
     name: Trenta (WhatsUpCams)
@@ -2155,8 +2116,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: vogel-16-wuc-1
     name: Vogel (WhatsUpCams 1)
@@ -2168,8 +2128,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: vogel-16-wuc-2
     name: Vogel (WhatsUpCams 2)
@@ -2181,8 +2140,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: vogel-16-wuc-3
     name: Vogel (WhatsUpCams 3)
@@ -2194,8 +2152,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: vogel-16-wuc-4
     name: Vogel (WhatsUpCams 4)
@@ -2207,8 +2164,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: vogel-16-wuc-5
     name: Vogel (WhatsUpCams 5)
@@ -2220,8 +2176,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: celje-letno-kopalisce-361-wuc
     name: Celje (letno kopališče) (WhatsUpCams)
@@ -2233,8 +2188,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: crna-na-koroskem-smucisce-crna-5229-wuc
     name: Črna na Koroškem (smučišče Črna) (WhatsUpCams)
@@ -2246,8 +2200,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: golte-34-wuc-1
     name: Golte (WhatsUpCams 1)
@@ -2259,8 +2212,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: golte-34-wuc-2
     name: Golte (WhatsUpCams 2)
@@ -2272,8 +2224,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: golte-34-wuc-3
     name: Golte (WhatsUpCams 3)
@@ -2285,8 +2236,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: krvavec-33-wuc-1
     name: Krvavec (WhatsUpCams 1)
@@ -2298,8 +2248,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: krvavec-33-wuc-2
     name: Krvavec (WhatsUpCams 2)
@@ -2311,8 +2260,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: krvavec-vrtljiva-kamera-3327-wuc
     name: Krvavec (vrtljiva kamera) (WhatsUpCams)
@@ -2324,8 +2272,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: letalisce-celje-letalisce-levec-5072-wuc-1
     name: Letališče Celje (Letališče Levec) (WhatsUpCams 1)
@@ -2337,8 +2284,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: letalisce-celje-letalisce-levec-5072-wuc-2
     name: Letališče Celje (Letališče Levec) (WhatsUpCams 2)
@@ -2350,8 +2296,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: ribnik-vrbje-5706-wuc
     name: Ribnik Vrbje (WhatsUpCams)
@@ -2363,8 +2308,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: velika-planina-gradisce-5118-wuc
     name: Velika planina (Gradišče) (WhatsUpCams)
@@ -2376,21 +2320,19 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: velika-planina-zeleni-rob-12-wuc-1
     name: Velika planina (Zeleni rob) (WhatsUpCams 1)
     location: Velika planina (Zeleni rob), Kamniško Savinjske Alpe
-    url: https://www.whatsupcams.com/en/webcams/undefined/undefined/undefined/undefined/
+    url: https://www.whatsupcams.com/wgt/si_velikaplanina05?hribi.net
     mode: direct
     image_url: https://cdn.whatsupcams.com/snapshot/si_velikaplanina05.jpg
     wait_seconds: 0
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: velika-planina-zeleni-rob-12-wuc-2
     name: Velika planina (Zeleni rob) (WhatsUpCams 2)
@@ -2402,8 +2344,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: veliki-zvoh-2133-wuc
     name: Veliki Zvoh (WhatsUpCams)
@@ -2415,21 +2356,19 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: belska-planina-svecica-4262-wuc
     name: Belska planina (Svečica) (WhatsUpCams)
     location: Belska planina (Svečica), Karavanke
-    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/undefined/struska-nad-jesenicami-live-webcam-planina-svecica-belska-planina-karavanke-slovenia/
+    url: https://www.whatsupcams.com/wgt/si_struska01?hribi.net
     mode: direct
     image_url: https://cdn.whatsupcams.com/snapshot/si_struska01.jpg
     wait_seconds: 0
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: bukovnik-527-wuc
     name: Bukovnik (WhatsUpCams)
@@ -2441,8 +2380,7 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: crna-na-koroskem-center-5228-wuc
     name: Črna na Koroškem (Center) (WhatsUpCams)
@@ -2454,21 +2392,19 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: koca-na-golici-5059-wuc
     name: Koča na Golici (WhatsUpCams)
     location: Koča na Golici, Karavanke
-    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/undefined/webcam-koca-na-golici-1582-m-slovenia/
+    url: https://www.whatsupcams.com/wgt/si_jesenice01?hribi.net
     mode: direct
     image_url: https://cdn.whatsupcams.com/snapshot/si_jesenice01.jpg
     wait_seconds: 0
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
   - id: velenje-plaza-velenje-5850-wuc
     name: Velenje (Plaža Velenje) (WhatsUpCams)
@@ -2480,6 +2416,5 @@ cameras:
     active: true
     extra:
       provider: whatsupcams
-      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
-        Slike so objavljene z dovoljenjem WhatsUpCams.'
+      notice: 'Možnost premične kamere: kader se lahko spreminja, zato slika ni vedno enaka.'
 
