@@ -43,7 +43,12 @@ from backend.config import Camera, load_config  # noqa: E402
 BASE = "https://www.hribi.net"
 LIST_URL = BASE + "/spletne_kamere_v_gorah"
 WANTED = ("julijske alpe", "kamnisko savinjske alpe", "karavanke")
-HARD_SKIP = ("whatsupcams", "youtube", "youtu.be")
+HARD_SKIP = ("whatsupcams", "youtube", "youtu.be")  # slike teh gostiteljev so logotipi/sličice, ne žive slike
+NEVER = ("youtube", "youtu.be")                      # YouTube: pogoji prepovedujejo samodejni dostop
+# WhatsUpCams: samo z --allow-whatsupcams (pisno dovoljenje WhatsUpCams; hrani ga in preveri obseg).
+WUC_EXTRA = {"provider": "whatsupcams",
+             "notice": "Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka. "
+                       "Slike so objavljene z dovoljenjem WhatsUpCams."}
 AD_HOSTS = ("doubleclick", "googlesyndication", "googletagmanager", "google.com", "gstatic", "facebook",
             "twitter", "addthis", "hribi.net")
 CAM_RE = re.compile(r"/spletna_kamera/([^/?#]+)/(\d+)")
@@ -87,7 +92,7 @@ def clean_image_url(src: str) -> str:
     return src.split("?")[0] if u.query == "hribi.net" else src
 
 
-def parse_page(html: str, page_url: str) -> dict:
+def parse_page(html: str, page_url: str, allow_wuc: bool = False) -> dict:
     soup = BeautifulSoup(html, "html.parser")
     text = soup.get_text("\n")
     grab = lambda label: (re.search(label + r":\s*\n?\s*([^\n]+)", text) or [None, ""])[1].strip()
@@ -99,17 +104,37 @@ def parse_page(html: str, page_url: str) -> dict:
         if "/slike/" in src or not IMG_RE.search(src) or any(h in src for h in HARD_SKIP):
             continue
         images.append(clean_image_url(src))
+    skip = NEVER if allow_wuc else HARD_SKIP
     for tag in soup.find_all(["iframe", "video", "a"]):
         ref = tag.get("src") or tag.get("href") or ""
-        if any(h in ref for h in HARD_SKIP):
+        if any(h in ref for h in skip):
             skipped.append(ref)
     for fr in soup.find_all("iframe"):
         src = urljoin(page_url, fr.get("src", ""))
-        if src.startswith("http") and not any(h in src for h in AD_HOSTS + HARD_SKIP):
+        host = urlparse(src).netloc.lower()  # oglasni gostitelji po imenu gostitelja (ne po ?hribi.net v naslovu)
+        if src.startswith("http") and not any(h in host for h in AD_HOSTS) and not any(h in src for h in skip):
             players.append(src)
     return {"name": name, "country": grab("Država"), "range": grab("Gorovje"),
             "images": list(dict.fromkeys(images)), "skipped": skipped,
             "video": soup.find("video") is not None, "players": list(dict.fromkeys(players))}
+
+
+def wuc_widget(html: str, base: str) -> dict | None:
+    """WhatsUpCams widget je predogled (slika + gumb za predvajanje): trenutni posnetek kamere je JPG v
+    background-image elementa #wuc-player-wrapper. Vrne {"snapshot": url, "page": url ali None}."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    w = soup.find(id="wuc-player-wrapper")
+    if not w:
+        return None
+    m = re.search(r"url\(\s*['\"]?([^'\")\s]+)", w.get("style", ""))
+    if not m:
+        return None
+    snap = urljoin(base, m.group(1))
+    if not IMG_RE.search(snap) or not urlparse(snap).netloc.lower().endswith("whatsupcams.com"):
+        return None
+    a = w.select_one(".play a[href]")
+    page = urljoin(base, a["href"]) if a and urlparse(urljoin(base, a["href"])).netloc.lower().endswith("whatsupcams.com") else None
+    return {"snapshot": snap, "page": page}
 
 
 def make_id(slug: str, num: str, n: int, total: int, suffix: str = "") -> str:
@@ -126,6 +151,8 @@ def to_block(c: Camera) -> dict:
         b["selector"] = c.selector
         b["wait_seconds"] = c.wait_seconds
     b["active"] = c.active
+    if c.extra:
+        b["extra"] = c.extra
     return b
 
 
@@ -137,10 +164,14 @@ def main() -> int:
     ap.add_argument("--country", default="Slovenija")
     ap.add_argument("--no-validate", action="store_true")
     ap.add_argument("--allow-hosts", default="", help="gostitelji video predvajalnikov, ločeni z vejico")
+    ap.add_argument("--allow-whatsupcams", action="store_true",
+                    help="uvozi WhatsUpCams widgete (samo s pisnim dovoljenjem WhatsUpCams)")
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--out", default=str(ROOT / "out"))
     a = ap.parse_args()
     allowed = [h.strip().lower() for h in a.allow_hosts.split(",") if h.strip()]
+    if a.allow_whatsupcams:
+        allowed.append("whatsupcams.com")
 
     settings, existing = load_config(a.config)
     known_urls = {c.image_url for c in existing if c.image_url}
@@ -180,6 +211,23 @@ def main() -> int:
         f.write_text(r.text, encoding="utf-8")
         return r.text
 
+    def fetch_free(url: str, key: str) -> str:
+        """Prenos strani WhatsUpCams (pisno dovoljenje lastnika); predpomnjeno v out/hribi_cache."""
+        f = cache / f"{key}.html"
+        if f.exists():
+            return f.read_text(encoding="utf-8")
+        time.sleep(a.delay)
+        try:
+            r = client.get(url)
+        except httpx.HTTPError as e:
+            print(f"  {type(e).__name__}: {url}")
+            return ""
+        if r.status_code != 200:
+            print(f"  HTTP {r.status_code}: {url}")
+            return ""
+        f.write_text(r.text, encoding="utf-8")
+        return r.text
+
     def preview(cid: str, data: bytes) -> None:
         d = out / "hribi_preview"
         d.mkdir(exist_ok=True)
@@ -198,7 +246,7 @@ def main() -> int:
         page = get(url, f"{slug}_{num}")
         if not page:
             continue
-        p = parse_page(page, url)
+        p = parse_page(page, url, a.allow_whatsupcams)
         # država vsebuje iskano (tudi "Avstrija, Slovenija"); gorovje se začne z iskanim
         if norm(a.country) not in norm(p["country"]) or not any(norm(p["range"]).startswith(r) for r in WANTED):
             report["drugo gorovje/država"] += 1
@@ -229,34 +277,69 @@ def main() -> int:
             new.append(cam)
             count += 1
 
-        # Video samo tam, kjer ni slike.
+        # Video: samo tam, kjer ni slike. WhatsUpCams widgeti (z --allow-whatsupcams) vedno.
+        is_wuc = lambda u: "whatsupcams" in urlparse(u).netloc.lower()
+        wuc = [x for x in p["players"] if is_wuc(x)] if a.allow_whatsupcams else []
+        targets = []
         if not imgs:
-            targets = ([(url, None)] if p["video"] else []) + [(s, urlparse(s).netloc.lower()) for s in p["players"]]
-            for n, (target, host) in enumerate(targets, 1):
-                cid = make_id(slug, num, n, len(targets), "-video")
-                if cid in known_ids:
+            targets = ([(url, None)] if p["video"] else []) + \
+                      [(x, urlparse(x).netloc.lower()) for x in p["players"] if x not in wuc]
+        targets += [(x, urlparse(x).netloc.lower()) for x in wuc]
+        for n, (target, host) in enumerate(targets, 1):
+            w = host is not None and is_wuc(target)
+            cid = make_id(slug, num, n, len(targets), "-wuc" if w else "-video")
+            if cid in known_ids:
+                report["že v konfiguraciji"] += 1
+                continue
+            if w:
+                # WhatsUpCams (pisno dovoljenje): widget je predogled; slika je JPG na cdn.whatsupcams.com
+                info = wuc_widget(fetch_free(target, f"wuc_{cid}"), target)
+                if not info:
+                    report["WhatsUpCams: slike ni v widgetu"] += 1
+                    print(f"  WhatsUpCams: v widgetu ni slike: {target}")
+                    continue
+                if info["snapshot"] in known_urls:
                     report["že v konfiguraciji"] += 1
                     continue
-                cam = Camera(cid, p["name"] + " (video)", loc, target, "video", selector="video",
-                             wait_seconds=5, active=False)
-                if host is None or any(h in host for h in allowed):
-                    # tvoja stran ali dovoljen gostitelj: preizkusi zajem frame-a
-                    if a.no_validate:
-                        cam.active = True
-                    else:
-                        r = capture_camera(cam, settings)
-                        cam.active = r.ok
-                        if r.ok:
-                            preview(cid, r.data)
-                        else:
-                            report["video: napaka zajema"] += 1
-                            print(f"  video neveljavno [{r.stage}] {target}: {r.error}")
+                cam = Camera(cid, p["name"] + (f" (WhatsUpCams {n})" if len(targets) > 1 else " (WhatsUpCams)"),
+                             loc, info["page"] or target, "direct", image_url=info["snapshot"], wait_seconds=0,
+                             active=False, extra=dict(WUC_EXTRA))
+                if a.no_validate:
+                    cam.active = True
                 else:
-                    pending_hosts[host] += 1  # ne obiščemo, dokler ni dovoljen
-                    report["video: čaka na dovoljenje gostitelja"] += 1
+                    r = capture_camera(cam, settings)
+                    cam.active = r.ok
+                    if r.ok:
+                        preview(cid, r.data)
+                    else:
+                        report["WhatsUpCams: napaka zajema"] += 1
+                        print(f"  neveljavno [{r.stage}] {info['snapshot']}: {r.error}")
+                known_urls.add(info["snapshot"])
                 known_ids.add(cid)
                 new.append(cam)
                 count += 1
+                continue
+            cam = Camera(cid, p["name"] + " (video)", loc, target, "video", selector="video",
+                         wait_seconds=5, active=False)
+            if host is None or any(h in host for h in allowed):
+                # tvoja stran ali dovoljen gostitelj: preizkusi zajem frame-a
+                if a.no_validate:
+                    cam.active = True
+                else:
+                    r = capture_camera(cam, settings)
+                    cam.active = r.ok
+                    if r.ok:
+                        preview(cid, r.data)
+                    else:
+                        report["video: napaka zajema"] += 1
+                        print(f"  video neveljavno [{r.stage}] {target}: {r.error}")
+                    time.sleep(a.delay)
+            else:
+                pending_hosts[host] += 1  # ne obiščemo, dokler ni dovoljen
+                report["video: čaka na dovoljenje gostitelja"] += 1
+            known_ids.add(cid)
+            new.append(cam)
+            count += 1
 
         if not count and p["skipped"]:
             report["preskočeno (YouTube/WhatsUpCams)"] += 1

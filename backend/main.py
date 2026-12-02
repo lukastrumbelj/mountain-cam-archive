@@ -24,11 +24,12 @@ from .storage.r2_storage import LocalStorage, R2Storage
 from .timeutil import local_parts, nearest_slot
 
 
-def _host_limited(fn, per_host: int, max_timeouts: int = 2):
+def _host_limited(fn, per_host: int, max_timeouts: int = 2, browser_parallel: int = 3):
     """Največ `per_host` hkratnih zahtev na strežnik. Če strežnik ob zagonu ni dosegljiv
     (>= max_timeouts timeoutov in nobenega uspeha), preostale kamere tega strežnika preskoči."""
     locks, guard = defaultdict(lambda: threading.BoundedSemaphore(per_host)), threading.Lock()
     timeouts, successes = defaultdict(int), defaultdict(int)
+    browser = threading.BoundedSemaphore(max(1, browser_parallel))  # Chrome je težak: malo hkrati
 
     def wrapped(cam, settings):
         host = urlparse(cam.image_url or cam.url).netloc
@@ -39,7 +40,11 @@ def _host_limited(fn, per_host: int, max_timeouts: int = 2):
                 if timeouts[host] >= max_timeouts and not successes[host]:
                     return CaptureResult(cam.id, False, stage="reachable",
                                          error=f"strežnik {host} ni dosegljiv iz zagona (preskočeno)")
-            res = fn(cam, settings)
+            if cam.mode == "direct":
+                res = fn(cam, settings)
+            else:
+                with browser:
+                    res = fn(cam, settings)
             with guard:
                 if res.ok:
                     successes[host] += 1
@@ -103,7 +108,8 @@ def run_capture(cams, settings, storage, capture_fn=capture_camera, manual=False
             continue
         todo.append(cam)
 
-    fn = _host_limited(capture_fn, int(settings.get("per_host", 2)))
+    fn = _host_limited(capture_fn, int(settings.get("per_host", 2)),
+                       browser_parallel=int(settings.get("browser_parallel", 3)))
     deadline = time.monotonic() + float(settings.get("max_runtime_minutes", 12)) * 60
     ex = ThreadPoolExecutor(max_workers=max(1, int(settings.get("workers", 12))))
     pending = {ex.submit(fn, cam, settings): cam for cam in todo}

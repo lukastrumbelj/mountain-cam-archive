@@ -71,3 +71,36 @@ def test_manual_uses_actual_time(tmp_path):
     one = [Camera("a", "a", "l", "http://x", "direct", image_url="http://x/i.jpg")]
     run_capture(one, DEFAULTS, st, capture_fn=fake, manual=True)
     assert st.get("archive/a/2026/11/22/13-05.jpg") == JPEG
+
+
+def test_notice_in_status_and_browser_limit():
+    import threading
+    import time
+    from datetime import datetime, timezone
+    from backend.config import DEFAULTS, Camera
+    from backend.capture.capture_manager import CaptureResult
+    from backend.main import run_capture
+    from backend.storage.r2_storage import LocalStorage
+    import tempfile
+    jpg = __import__("io").BytesIO()
+    __import__("PIL.Image", fromlist=["Image"]).effect_noise((300, 200), 80).convert("RGB").save(jpg, "JPEG")
+    cams = [Camera(f"v{i}", "V", "x, Julijske Alpe", f"https://w{i}.si/p", "video", selector="video",
+                   extra={"notice": "Premična kamera"}) for i in range(8)]
+    cams.append(Camera("d1", "D", "x", "https://d.si/p", "direct", image_url="https://d.si/i.jpg"))
+    live, peak, lock = [0], [0], threading.Lock()
+
+    def fake(c, s):
+        with lock:
+            live[0] += 1
+            peak[0] = max(peak[0], live[0])
+        time.sleep(0.2)
+        with lock:
+            live[0] -= 1
+        return CaptureResult(c.id, True, jpg.getvalue(), 300, 200, len(jpg.getvalue()),
+                             captured_at_utc=datetime.now(timezone.utc))
+    st = LocalStorage(tempfile.mkdtemp())
+    run_capture(cams, {**DEFAULTS, "browser_parallel": 2}, st, capture_fn=fake, manual=True)
+    import json
+    status = json.loads(st.get("meta/status.json"))["cameras"]
+    assert status["v3"]["notice"] == "Premična kamera" and status["d1"]["notice"] is None
+    assert peak[0] <= 3  # največ 2 brskalnika + 1 direct hkrati

@@ -1637,3 +1637,849 @@ cameras:
     wait_seconds: 0
     active: false
 
+  # --- uvoz s hribi.net ---
+  - id: blejsko-jezero-2113-wuc
+    name: Blejsko jezero (WhatsUpCams)
+    location: Blejsko jezero, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Bled/panorama-lake-bled/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_bled1.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: bovec-1317-wuc
+    name: Bovec (WhatsUpCams)
+    location: Bovec, Julijske Alpe
+    url: https://www.whatsupcams.com/wgt/si_bovec?hribi.net
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_bovec.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: cezsoca-4951-wuc
+    name: Čezsoča (WhatsUpCams)
+    location: Čezsoča, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/goriska/Bovec/webcam-cezsoca-amazing-view-of-soca-river/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_cezsoca01.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: erjavceva-koca-na-vrsicu-4354-wuc-1
+    name: Erjavčeva koča na Vršiču (WhatsUpCams 1)
+    location: Erjavčeva koča na Vršiču, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Kranjska Gora/vrsic-live-webcam-erjavceva-house-view-to-prisojnik-slovenia/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_vrsic01.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: erjavceva-koca-na-vrsicu-4354-wuc-2
+    name: Erjavčeva koča na Vršiču (WhatsUpCams 2)
+    location: Erjavčeva koča na Vršiču, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Kranjska Gora/live-webcam-vrsic-erjavceva-house-slovenia/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_vrsic02.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: gozd-martuljek-5472-wuc
+    name: Gozd - Martuljek (WhatsUpCams)
+    location: Gozd - Martuljek, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Kranjska Gora/gozd-martuljek-spik/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_gozdmartuljk01.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: italijanska-kostnica-nad-kobaridom-4952-wuc
+    name: Italijanska kostnica nad Kobaridom (WhatsUpCams)
+    location: Italijanska kostnica nad Kobaridom, Julijske Alpe
+    url: https://www.whatsupcams.com/wgt/si_kobarid05?hribi.net
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kobarid05.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: jezero-jasna-3352-wuc
+    name: Jezero Jasna (WhatsUpCams)
+    location: Jezero Jasna, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Kranjska Gora/webcam-live-lake-jasna-kranjska-gora-slovenia/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_jasna01.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: kanin-3-wuc-1
+    name: Kanin (WhatsUpCams 1)
+    location: Kanin, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/goriska/Bovec/kanin-webcam-ski-resort-prestreljenik/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kanin01.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: kanin-3-wuc-2
+    name: Kanin (WhatsUpCams 2)
+    location: Kanin, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/goriska/Bovec/kanin-livecam-bovec/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kanin02.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: kobarid-500-wuc-1
+    name: Kobarid (WhatsUpCams 1)
+    location: Kobarid, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/goriska/Kobarid/webcam-kobarid-paragliders-kobarid-ozben/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kobarid02.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: kobarid-500-wuc-2
+    name: Kobarid (WhatsUpCams 2)
+    location: Kobarid, Julijske Alpe
+    url: https://www.whatsupcams.com/wgt/si_kobarid03?hribi.net
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kobarid03.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: kobla-623-wuc
+    name: Kobla (WhatsUpCams)
+    location: Kobla, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Bohinj/live-webcam-ski-resort-smucisce-kozji-hrbet-bohinjska-bistrica-slovenia/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kozjihrbet01.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: koca-na-planini-kuhinja-3576-wuc
+    name: Koča na planini Kuhinja (WhatsUpCams)
+    location: Koča na planini Kuhinja, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/goriska/Kobarid/webcam-krn-planina-kuhinja-kobarid-slovenia/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kobarid04.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: koca-na-planini-razor-5016-wuc-1
+    name: Koča na planini Razor (WhatsUpCams 1)
+    location: Koča na planini Razor, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/goriska/Tolmin/planina-razor-webcam-vogel-globoko/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_prazor01.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: koca-na-planini-razor-5016-wuc-2
+    name: Koča na planini Razor (WhatsUpCams 2)
+    location: Koča na planini Razor, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/goriska/Tolmin/planina-razor-mountain-hut-live-cam-tolminski-migovec/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_prazor02.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: kranjska-gora-7-wuc-1
+    name: Kranjska Gora (WhatsUpCams 1)
+    location: Kranjska Gora, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Kranjska Gora/webcam-ski-center-kranjska-gora-vitranc/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kranjskagora1.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: kranjska-gora-7-wuc-2
+    name: Kranjska Gora (WhatsUpCams 2)
+    location: Kranjska Gora, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Kranjska Gora/live-cam-ski-kranjska-gora-vitranc-slovenia/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kranjskagora9.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: kranjska-gora-7-wuc-3
+    name: Kranjska Gora (WhatsUpCams 3)
+    location: Kranjska Gora, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/undefined/undefined/undefined/bike-park-kranjska-gora/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kranjskagora6.jpg
+    wait_seconds: 0
+    active: false
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: kranjska-gora-7-wuc-4
+    name: Kranjska Gora (WhatsUpCams 4)
+    location: Kranjska Gora, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Kranjska Gora/rtc-kranjska-gora-vitranc-1/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kranjskagora7.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: kranjska-gora-7-wuc-5
+    name: Kranjska Gora (WhatsUpCams 5)
+    location: Kranjska Gora, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Kranjska Gora/webcam-kranjska-gora-beach/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kranjskagora3.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: kranjska-gora-7-wuc-6
+    name: Kranjska Gora (WhatsUpCams 6)
+    location: Kranjska Gora, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Kranjska Gora/ski-kranjska-gora-ski-run-mojca-rozle/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kranjskagora2.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: kranjska-gora-brsnina-5250-wuc
+    name: Kranjska Gora  (Brsnina) (WhatsUpCams)
+    location: Kranjska Gora  (Brsnina), Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Kranjska Gora/ski-kranjska-gora-brsnina/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kranjskagora15.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: kranjska-gora-velika-dolina-5249-wuc
+    name: Kranjska Gora  (Velika Dolina) (WhatsUpCams)
+    location: Kranjska Gora  (Velika Dolina), Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Kranjska Gora/ski-kranjska-gora-velika-dolina/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kranjskagora14.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: kranjska-gora-podkoren-vrtljiva-kamera-3351-wuc
+    name: Kranjska Gora (Podkoren (vrtljiva kamera)) (WhatsUpCams)
+    location: Kranjska Gora (Podkoren (vrtljiva kamera)), Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Kranjska Gora/ski-resort-kranjska-gora-vitranc-1-upper-station/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kranjskagora10.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: kranjska-gora-podkoren-2184-wuc-2
+    name: Kranjska Gora (Podkoren) (WhatsUpCams 2)
+    location: Kranjska Gora (Podkoren), Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Kranjska Gora/podkoren-kranjska-gora-finish-giant-slalom/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kranjskagora5.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: kranjska-gora-vrtljiva-kamera-3349-wuc
+    name: Kranjska Gora (vrtljiva kamera) (WhatsUpCams)
+    location: Kranjska Gora (vrtljiva kamera), Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Kranjska Gora/webcam-ski-resort-kranjska-gora-slovenia/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kranjskagora8.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: letalisce-bovec-4959-wuc-1
+    name: Letališče Bovec (WhatsUpCams 1)
+    location: Letališče Bovec, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/goriska/Bovec/live-webcam-bovec-airport/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_bovec02.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: letalisce-bovec-4959-wuc-2
+    name: Letališče Bovec (WhatsUpCams 2)
+    location: Letališče Bovec, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/goriska/Bovec/bovec-airport-webcam-skydive-bovec/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_bovec03.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: log-pod-mangartom-4311-wuc
+    name: Log pod Mangartom (WhatsUpCams)
+    location: Log pod Mangartom, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/goriska/Bovec/log-pod-mangartom-webcam-view-to-jerebica-and-rombon-bovec-slovenia/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_logmangart02.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: matajur-1687-wuc
+    name: Matajur (WhatsUpCams)
+    location: Matajur, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Italy/friuli-venezia-giulia/Sovodnje-Savogna/matajur-webcam-dom-on-matajur/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/it_matajur01.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: most-na-soci-1677-wuc
+    name: Most na Soči (WhatsUpCams)
+    location: Most na Soči, Julijske Alpe
+    url: https://www.whatsupcams.com/wgt/si_mostnasoci03?hribi.net
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_mostnasoci03.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: pokljuka-1700-wuc
+    name: Pokljuka (WhatsUpCams)
+    location: Pokljuka, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Bohinj/sports-centre-pokljuka-rudno-polje/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_pokljuka1.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: smucisce-kozji-hrbet-5751-wuc
+    name: Smučišče Kozji hrbet (WhatsUpCams)
+    location: Smučišče Kozji hrbet, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Bohinj/webcam-bohinjska-bistrica-kozji-hrbet/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kozjihrbet02.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: soriska-planina-288-wuc-1
+    name: Soriška planina (WhatsUpCams 1)
+    location: Soriška planina, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Sorica/live-webcam-sorica-ski-resort-sorska-planina-slovenia/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_sorica04.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: soriska-planina-288-wuc-2
+    name: Soriška planina (WhatsUpCams 2)
+    location: Soriška planina, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Sorica/sorica-webcam-ski-resort/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_sorica02.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: soriska-planina-288-wuc-3
+    name: Soriška planina (WhatsUpCams 3)
+    location: Soriška planina, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Sorica/webcam-sorica-ski-resort-2/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_sorica03.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: stol-kobariski-1881-wuc
+    name: Stol (Kobariški) (WhatsUpCams)
+    location: Stol (Kobariški), Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/goriska/Kobarid/kobarid-view-kobariski-stol/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_kobarid01.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: tolmin-1775-wuc
+    name: Tolmin (WhatsUpCams)
+    location: Tolmin, Julijske Alpe
+    url: https://www.whatsupcams.com/wgt/si_tolmin?hribi.net
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_tolmin.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: trenta-1729-wuc
+    name: Trenta (WhatsUpCams)
+    location: Trenta, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/goriska/Trenta/webcam-trenta-view-splevt-pihavec-and-prisojnika/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_trenta01.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: vogel-16-wuc-1
+    name: Vogel (WhatsUpCams 1)
+    location: Vogel, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Bohinj/vogel-live-webcam-brunarica-slovenia/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_vogel5.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: vogel-16-wuc-2
+    name: Vogel (WhatsUpCams 2)
+    location: Vogel, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Bohinj/vogel-ski-resort-snow-park/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_vogel2.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: vogel-16-wuc-3
+    name: Vogel (WhatsUpCams 3)
+    location: Vogel, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Bohinj/ski-resort-vogel/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_vogel1.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: vogel-16-wuc-4
+    name: Vogel (WhatsUpCams 4)
+    location: Vogel, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Bohinj/lake-bohinj-ribcev-laz/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_vogel4.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: vogel-16-wuc-5
+    name: Vogel (WhatsUpCams 5)
+    location: Vogel, Julijske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Bohinj/vogel-ski-resort-view-orlova-glava-triglav/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_vogel3.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: celje-letno-kopalisce-361-wuc
+    name: Celje (letno kopališče) (WhatsUpCams)
+    location: Celje (letno kopališče), Kamniško Savinjske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/savinja/Celje/webcam-celje-main-swimming-pool/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_celje02.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: crna-na-koroskem-smucisce-crna-5229-wuc
+    name: Črna na Koroškem (smučišče Črna) (WhatsUpCams)
+    location: Črna na Koroškem (smučišče Črna), Kamniško Savinjske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/carinthia/Črna na Koroškem/crna-na-koroskem-ski-slope/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_crna01.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: golte-34-wuc-1
+    name: Golte (WhatsUpCams 1)
+    location: Golte, Kamniško Savinjske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/savinja/Mozirje/ski-resort-golte-hotel/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_golte1.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: golte-34-wuc-2
+    name: Golte (WhatsUpCams 2)
+    location: Golte, Kamniško Savinjske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/savinja/Mozirje/golte-ski-resort-live-webcam-view-to-medvedjak-slovenia/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_golte4.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: golte-34-wuc-3
+    name: Golte (WhatsUpCams 3)
+    location: Golte, Kamniško Savinjske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/savinja/Mozirje/ski-center-golte/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_golte3.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: krvavec-33-wuc-1
+    name: Krvavec (WhatsUpCams 1)
+    location: Krvavec, Kamniško Savinjske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Krvavec/krvavec-funicular-station/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_krvavec3.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: krvavec-33-wuc-2
+    name: Krvavec (WhatsUpCams 2)
+    location: Krvavec, Kamniško Savinjske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Krvavec/webcam-krvavec-funicolar-station/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_krvavec2.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: krvavec-vrtljiva-kamera-3327-wuc
+    name: Krvavec (vrtljiva kamera) (WhatsUpCams)
+    location: Krvavec (vrtljiva kamera), Kamniško Savinjske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Krvavec/krvavec-webcam-hotel/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_krvavec7.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: letalisce-celje-letalisce-levec-5072-wuc-1
+    name: Letališče Celje (Letališče Levec) (WhatsUpCams 1)
+    location: Letališče Celje (Letališče Levec), Kamniško Savinjske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/savinja/Celje/webcam-celje-airfield-ljcl-slovenia/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_celje04.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: letalisce-celje-letalisce-levec-5072-wuc-2
+    name: Letališče Celje (Letališče Levec) (WhatsUpCams 2)
+    location: Letališče Celje (Letališče Levec), Kamniško Savinjske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/savinja/Celje/celje-airfield-livecam/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_celje05.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: ribnik-vrbje-5706-wuc
+    name: Ribnik Vrbje (WhatsUpCams)
+    location: Ribnik Vrbje, Kamniško Savinjske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/savinja/Žalec/webcam-ribnik-vrbje-zalec/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_zalec02.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: velika-planina-gradisce-5118-wuc
+    name: Velika planina (Gradišče) (WhatsUpCams)
+    location: Velika planina (Gradišče), Kamniško Savinjske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Kamnik/velika-planina-gradisce/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_velikaplanina04.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: velika-planina-zeleni-rob-12-wuc-1
+    name: Velika planina (Zeleni rob) (WhatsUpCams 1)
+    location: Velika planina (Zeleni rob), Kamniško Savinjske Alpe
+    url: https://www.whatsupcams.com/en/webcams/undefined/undefined/undefined/undefined/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_velikaplanina05.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: velika-planina-zeleni-rob-12-wuc-2
+    name: Velika planina (Zeleni rob) (WhatsUpCams 2)
+    location: Velika planina (Zeleni rob), Kamniško Savinjske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Kamnik/velika-planina-live/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_velikaplanina03.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: veliki-zvoh-2133-wuc
+    name: Veliki Zvoh (WhatsUpCams)
+    location: Veliki Zvoh, Kamniško Savinjske Alpe
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/Krvavec/ski-krvavec-veliki-zvoh-1971m/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_krvavec6.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: belska-planina-svecica-4262-wuc
+    name: Belska planina (Svečica) (WhatsUpCams)
+    location: Belska planina (Svečica), Karavanke
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/undefined/struska-nad-jesenicami-live-webcam-planina-svecica-belska-planina-karavanke-slovenia/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_struska01.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: bukovnik-527-wuc
+    name: Bukovnik (WhatsUpCams)
+    location: Bukovnik, Karavanke
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/carinthia/Šentjanž pri Dravogradu/ski-center-bukovnik/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_bukovnik.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: crna-na-koroskem-center-5228-wuc
+    name: Črna na Koroškem (Center) (WhatsUpCams)
+    location: Črna na Koroškem (Center), Karavanke
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/carinthia/Črna na Koroškem/crna-na-koroskem-city-center/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_crna02.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: koca-na-golici-5059-wuc
+    name: Koča na Golici (WhatsUpCams)
+    location: Koča na Golici, Karavanke
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/upper-carniola/undefined/webcam-koca-na-golici-1582-m-slovenia/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_jesenice01.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+
+  - id: velenje-plaza-velenje-5850-wuc
+    name: Velenje (Plaža Velenje) (WhatsUpCams)
+    location: Velenje (Plaža Velenje), Karavanke
+    url: https://www.whatsupcams.com/en/webcams/Slovenia/savinja/Velenje/velenje-lake-webcam-velenje-beach/
+    mode: direct
+    image_url: https://cdn.whatsupcams.com/snapshot/si_velenje01.jpg
+    wait_seconds: 0
+    active: true
+    extra:
+      provider: whatsupcams
+      notice: 'Premična kamera: kader se lahko spreminja, zato slika ni vedno enaka.
+        Slike so objavljene z dovoljenjem WhatsUpCams.'
+

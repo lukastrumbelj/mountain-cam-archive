@@ -54,3 +54,38 @@ def test_helpers():
     assert clean_image_url("https://a/b.jpg?v=1") == "https://a/b.jpg?v=1"
     assert make_id("sele___zell", "1785", 1, 1) == "sele-zell-1785"
     assert make_id("pokljuka", "1700", 2, 3) == "pokljuka-1700-2"
+
+
+def test_whatsupcams_only_with_permission_flag():
+    from import_hribi import WUC_EXTRA, to_block
+    from backend.config import Camera
+    html = ('<h1>Vogel</h1><iframe src="https://www.whatsupcams.com/wgt/si_vogel5?hribi.net"></iframe>'
+            '<iframe src="https://www.youtube.com/embed/abc"></iframe>')
+    # brez dovoljenja: preskočeno, ni predvajalnika
+    p = parse_page(html, "https://www.hribi.net/spletna_kamera/vogel/16")
+    assert p["players"] == [] and any("whatsupcams" in s for s in p["skipped"])
+    # z dovoljenjem: widget je predvajalnik; YouTube je še vedno preskočen
+    p = parse_page(html, "https://www.hribi.net/spletna_kamera/vogel/16", allow_wuc=True)
+    assert p["players"] == ["https://www.whatsupcams.com/wgt/si_vogel5?hribi.net"]
+    assert p["skipped"] == ["https://www.youtube.com/embed/abc"]
+    c = Camera("vogel-16-wuc", "Vogel (WhatsUpCams)", "Bohinj, Julijske Alpe", p["players"][0], "video",
+               selector="video", wait_seconds=8, extra=dict(WUC_EXTRA))
+    b = to_block(c)
+    assert b["mode"] == "video" and b["extra"]["provider"] == "whatsupcams" and "Premična" in b["extra"]["notice"]
+
+
+def test_wuc_widget_snapshot_from_real_structure():
+    from import_hribi import wuc_widget
+    bovec = ('<body><div id="wuc-player-wrapper" style="background-image: url(\'https://cdn.whatsupcams.com/snapshot/si_bovec.jpg\');">'
+             '<div class="play"><a href="https://www.go2025.eu/en/webcam/bovec?translate=true"><svg></svg></a></div></div></body>')
+    vogel = ('<body><div id="wuc-player-wrapper" style="background-image: url(\'https://cdn.whatsupcams.com/snapshot/si_vogel5.jpg\');">'
+             '<div class="play"><a href="https://www.whatsupcams.com/sl/webcams/Slovenija/gorenjska-sl/Bohinj/vogel-spletna-kamera-brunarica-bohinj/">'
+             '<img src="data:image/svg+xml;base64,AAAA"></a></div></div></body>')
+    w = "https://www.whatsupcams.com/wgt/si_bovec?hribi.net"
+    b = wuc_widget(bovec, w)
+    assert b == {"snapshot": "https://cdn.whatsupcams.com/snapshot/si_bovec.jpg", "page": None}  # go2025.eu ni WhatsUpCams
+    v = wuc_widget(vogel, w)
+    assert v["snapshot"].endswith("si_vogel5.jpg") and v["page"].startswith("https://www.whatsupcams.com/sl/webcams/")
+    assert wuc_widget("<html></html>", w) is None
+    # slika na tujem gostitelju se ne sprejme
+    assert wuc_widget('<div id="wuc-player-wrapper" style="background-image:url(https://evil.example/x.jpg)"></div>', w) is None

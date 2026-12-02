@@ -72,7 +72,7 @@ def update_status(status: dict, cam, *, ok: bool, attempt_utc: datetime, error: 
                   slot: str | None = None) -> None:
     e = status["cameras"].setdefault(cam.id, {"consecutive_failures": 0, "dates": []})
     e.update(name=cam.name, location=cam.location, url=cam.url, active=cam.active,
-             last_attempt_utc=iso(attempt_utc))
+             notice=(cam.extra or {}).get("notice"), last_attempt_utc=iso(attempt_utc))
     if ok:
         e.update(status="ok", error=None, stage=None, last_success_utc=iso(attempt_utc),
                  last_image=image, last_date=d.isoformat(), last_slot=slot, consecutive_failures=0)
@@ -85,4 +85,5 @@ def update_status(status: dict, cam, *, ok: bool, attempt_utc: datetime, error: 
 
 def mark_inactive(status: dict, cam) -> None:
     e = status["cameras"].setdefault(cam.id, {"consecutive_failures": 0, "dates": []})
-    e.update(name=cam.name, location=cam.location, url=cam.url, active=False, status="inactive")
+    e.update(name=cam.name, location=cam.location, url=cam.url, active=False, status="inactive",
+             notice=(cam.extra or {}).get("notice"))

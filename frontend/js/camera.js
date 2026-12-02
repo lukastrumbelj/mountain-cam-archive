@@ -127,9 +127,12 @@ try {
   }
   const h = health(cam);
   $("#badge").replaceChildren(el("span", { className: `badge ${h.key}`, textContent: h.label }));
+  const boxes = [];
+  if (cam.notice) boxes.push(el("div", { className: "warn-box", textContent: `⚠ ${cam.notice}` }));
   if (cam.status === "error" && cam.error) {
-    $("#err").replaceChildren(el("div", { className: "error-box", textContent: `Zadnji poskus ni uspel: ${cam.error}` }));
+    boxes.push(el("div", { className: "error-box", textContent: `Zadnji poskus ni uspel: ${cam.error}` }));
   }
+  $("#err").replaceChildren(...boxes);
 
   dates = [...(cam.dates || [])].sort().reverse();
   if (!dates.length) throw new Error("Za to kamero še ni slik.");

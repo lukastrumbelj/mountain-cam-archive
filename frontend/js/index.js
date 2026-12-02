@@ -14,6 +14,7 @@ function card(id, c) {
     el("div", { className: "body" },
       el("h2", { textContent: c.name }),
       el("div", { className: "muted", textContent: c.location || "" }),
+      c.notice ? el("div", { className: "notice-tag", textContent: "⚠ Premična kamera", title: c.notice }) : "",
       el("div", { className: "row" },
         el("span", { className: "muted", textContent: `Zadnji zajem: ${fmtDateTime(c.last_success_utc)}` }),
         el("span", { className: `badge ${h.key}`, textContent: h.label })),
