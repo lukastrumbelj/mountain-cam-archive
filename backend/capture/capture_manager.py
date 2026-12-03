@@ -5,7 +5,7 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 
 from ..config import Camera
-from . import browser_capture, css_capture, direct_image
+from . import browser_capture, css_capture, direct_image, hls_frame
 from .errors import CaptureError
 from .validate import validate_image
 
@@ -27,6 +27,8 @@ class CaptureResult:
 def _raw_capture(cam: Camera, settings: dict) -> bytes:
     if cam.mode == "direct":
         return direct_image.fetch(cam, settings)
+    if cam.mode == "hls":
+        return hls_frame.fetch(cam, settings)
     if cam.mode == "selector":
         return css_capture.capture(cam, settings)
     if cam.mode in ("screenshot", "custom"):

@@ -40,7 +40,7 @@ def _host_limited(fn, per_host: int, max_timeouts: int = 2, browser_parallel: in
                 if timeouts[host] >= max_timeouts and not successes[host]:
                     return CaptureResult(cam.id, False, stage="reachable",
                                          error=f"strežnik {host} ni dosegljiv iz zagona (preskočeno)")
-            if cam.mode == "direct":
+            if cam.mode in ("direct", "hls"):
                 res = fn(cam, settings)
             else:
                 with browser:

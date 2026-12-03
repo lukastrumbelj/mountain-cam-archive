@@ -6,7 +6,7 @@ from pathlib import Path
 
 import yaml
 
-MODES = {"direct", "selector", "screenshot", "custom", "video"}
+MODES = {"direct", "selector", "screenshot", "custom", "video", "hls"}
 
 DEFAULTS = {
     "user_agent": "MountainCamArchive/0.1 (personal non-commercial archive)",
@@ -54,6 +54,8 @@ def _problems(cam: Camera) -> list[str]:
         p.append("url mora biti http(s)")
     if cam.mode == "direct" and not cam.image_url:
         p.append("mode direct zahteva image_url")
+    if cam.mode == "hls" and not (cam.extra.get("hls_url") or cam.extra.get("stream_id") or cam.image_url):
+        p.append("mode hls zahteva extra.hls_url, extra.stream_id ali image_url (si_xxx.jpg)")
     if cam.mode == "selector" and not cam.selector:
         p.append("mode selector zahteva selector")
     if cam.mode == "custom" and not (cam.selector or cam.extra.get("steps")):
