@@ -20,6 +20,11 @@ DEFAULTS = {
     "per_host": 2,
     "browser_parallel": 3,
     "max_runtime_minutes": 12,
+    "freeze_mad_threshold": 1.0,  # povprečna razlika sličic 16x16 (0-255), do tu = nespremenjeno
+    "freeze_warn_captures": 6,    # nespremenjenih dnevnih zajemov do opozorila (~1 dan)
+    "freeze_off_captures": 18,    # do samodejnega izklopa (~3 dni)
+    "day_start_hour": 9,          # štejejo samo zajemi med temi urami (lokalno)
+    "day_end_hour": 15,
     "slots": ["07:00", "10:00", "13:00", "16:00", "19:00"],
 }
 

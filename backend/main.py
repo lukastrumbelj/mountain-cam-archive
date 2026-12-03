@@ -18,6 +18,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 from .capture.capture_manager import CaptureResult, capture_camera
+from . import fingerprint
 from .config import load_config
 from .metadata import metadata_manager as mm
 from .storage.r2_storage import LocalStorage, R2Storage
@@ -54,7 +55,31 @@ def _host_limited(fn, per_host: int, max_timeouts: int = 2, browser_parallel: in
     return wrapped
 
 
-def _store(cam, res, settings, storage, status, manual):
+def _load_fps(storage):
+    try:
+        return fingerprint.load(storage)
+    except Exception as e:  # noqa: BLE001
+        print(f"odtisi: nalaganje ni uspelo ({type(e).__name__}: {e}), nadaljujem brez", flush=True)
+        return None
+
+
+def _save_fps(storage, fps, cams, settings):
+    if fps is None:
+        return
+    try:
+        fingerprint.save(storage, fps)
+        warn = int(settings.get("freeze_warn_captures", 6))
+        names = {c.id: c.name for c in cams}
+        stuck = sorted(((e.get("day_unchanged", 0), i) for i, e in fps["cameras"].items()
+                        if e.get("day_unchanged", 0) >= warn and i in names), reverse=True)
+        if stuck:
+            print(f"Slika se ne spreminja (>= {warn} dnevnih zajemov): " +
+                  ", ".join(f"{i} ({n})" for n, i in stuck), flush=True)
+    except Exception as e:  # noqa: BLE001
+        print(f"odtisi: shranjevanje ni uspelo ({type(e).__name__}: {e})", flush=True)
+
+
+def _store(cam, res, settings, storage, status, manual, fps=None):
     tz = settings["timezone"]
     now = res.captured_at_utc or datetime.now(timezone.utc)
     slot_info = None if manual else nearest_slot(now, settings["slots"], tz,
@@ -89,6 +114,13 @@ def _store(cam, res, settings, storage, status, manual):
     except Exception as e:
         ok, err, stage = False, f"index: {type(e).__name__}: {e}", "storage"
 
+    if ok and fps is not None:  # opazovanje: napaka pri odtisu nikoli ne ustavi zajema
+        try:
+            fps["cameras"][cam.id] = fingerprint.observe(
+                fps["cameras"].get(cam.id), fingerprint.compute(res.data), now, local_dt.hour, settings)
+        except Exception as e:  # noqa: BLE001
+            print(f"odtis {cam.id}: {type(e).__name__}: {e}", flush=True)
+
     mm.update_status(status, cam, ok=ok, attempt_utc=now, error=err, stage=stage,
                      image=key, d=local_date, slot=slot)
     return {"id": cam.id, "ok": ok, "slot": slot, "error": err}
@@ -99,6 +131,7 @@ def run_capture(cams, settings, storage, capture_fn=capture_camera, manual=False
     Po max_runtime_minutes se čakanje prekine: nedokončane kamere so zabeležene kot napaka,
     status in že shranjene slike pa se vseeno zapišejo."""
     status = mm.load_status(storage)
+    fps = _load_fps(storage)
     report, todo = [], []
     for cam in cams:
         if only and cam.id not in only:
@@ -127,18 +160,19 @@ def run_capture(cams, settings, storage, capture_fn=capture_camera, manual=False
                     res = f.result()
                 except Exception as e:  # capture_camera ne vrže, a zaščita za druge capture_fn
                     res = CaptureResult(cam.id, False, error=f"{type(e).__name__}: {e}", stage="capture")
-                r = _store(cam, res, settings, storage, status, manual)
+                r = _store(cam, res, settings, storage, status, manual, fps)
                 report.append(r)
                 done_n += 1
                 print(f"[{done_n}/{len(todo)}] {'OK' if r['ok'] else 'NAPAKA'} {r['id']} {r['error'] or ''}", flush=True)
         for f, cam in list(pending.items()):  # časovna omejitev
             f.cancel()
             res = CaptureResult(cam.id, False, error="časovna omejitev zagona", stage="reachable")
-            report.append(_store(cam, res, settings, storage, status, manual))
+            report.append(_store(cam, res, settings, storage, status, manual, fps))
     finally:
         ex.shutdown(wait=False, cancel_futures=True)
 
     mm.save_status(storage, status, settings["retention_days"])
+    _save_fps(storage, fps, cams, settings)
     order = {c.id: i for i, c in enumerate(cams)}
     report.sort(key=lambda r: order.get(r["id"], 0))
     return report

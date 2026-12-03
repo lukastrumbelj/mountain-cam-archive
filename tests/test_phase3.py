@@ -102,5 +102,5 @@ def test_notice_in_status_and_browser_limit():
     run_capture(cams, {**DEFAULTS, "browser_parallel": 2}, st, capture_fn=fake, manual=True)
     import json
     status = json.loads(st.get("meta/status.json"))["cameras"]
-    assert status["v3"]["notice"] == "Premična kamera" and status["d1"]["notice"] is None
+    assert status["v3"]["notice"] == "Možnost premične kamere" and status["d1"]["notice"] is None
     assert peak[0] <= 3  # največ 2 brskalnika + 1 direct hkrati
