@@ -42,10 +42,40 @@ const PROBLEM_GROUPS = [
   ["auto_off", "Samodejno izklopljene (slika se ne spreminja že več dni)", (h) => h === "auto_off"],
 ];
 
+const ALL = "all", PROBLEMS = "_tezave";
+let sel = new URLSearchParams(location.search).get("g") || ALL;
+const filterBar = el("div", { className: "chips filters", role: "group", "aria-label": "Filter po gorovju" });
+grid.before(filterBar);
+
+function select(key) {
+  sel = key;
+  const u = new URL(location.href);
+  key === ALL ? u.searchParams.delete("g") : u.searchParams.set("g", key);
+  history.replaceState(null, "", u);
+  render();
+}
+
+function chip(key, label) {
+  const b = el("button", { type: "button", textContent: label, onclick: () => select(key) });
+  b.setAttribute("aria-pressed", String(sel === key));
+  return b;
+}
+
 function render() {
   const q = document.getElementById("search").value.trim().toLowerCase();
-  const shown = cams.filter(([, c]) => `${c.name} ${c.location}`.toLowerCase().includes(q));
-  const okCams = shown.filter(([, c]) => health(c).key === "ok");
+  const ranges = [...new Set(cams.map(([, c]) => rangeOf(c)))].sort((a, b) => a.localeCompare(b, "sl"));
+  const nBad = cams.filter(([, c]) => health(c).key !== "ok").length;
+  if (sel !== ALL && sel !== PROBLEMS && !ranges.includes(sel)) sel = ALL; // neznano gorovje v povezavi
+  if (sel === PROBLEMS && !nBad) sel = ALL;
+
+  filterBar.replaceChildren(
+    chip(ALL, `Vse kamere (${cams.length})`),
+    ...ranges.map((r) => chip(r, `${r} (${cams.filter(([, c]) => rangeOf(c) === r).length})`)),
+    ...(nBad ? [chip(PROBLEMS, `Kamere s težavami (${nBad})`)] : []));
+
+  const inRange = ([, c]) => sel === ALL || sel === PROBLEMS || rangeOf(c) === sel;
+  const shown = cams.filter((e) => inRange(e) && `${e[1].name} ${e[1].location}`.toLowerCase().includes(q));
+  const okCams = sel === PROBLEMS ? [] : shown.filter(([, c]) => health(c).key === "ok");
   const badCams = shown.filter(([, c]) => health(c).key !== "ok");
 
   const groups = new Map();
@@ -71,9 +101,9 @@ function render() {
   problemsBox.replaceChildren(...(sections.length
     ? [el("h2", { className: "range problems-title", textContent: `Kamere s težavami (${badCams.length})` }), ...sections]
     : []));
+  if (!shown.length) grid.replaceChildren(el("p", { className: "muted", textContent: "Ni kamer, ki bi ustrezale izbiri." }));
 
-  const bad = cams.filter(([, c]) => health(c).key !== "ok").length;
-  summary.textContent = `${cams.length} kamer, ${cams.length - bad} deluje` + (bad ? `, ${bad} s težavami` : "");
+  summary.textContent = `${cams.length} kamer, ${cams.length - nBad} deluje` + (nBad ? `, ${nBad} s težavami` : "");
 }
 
 try {
