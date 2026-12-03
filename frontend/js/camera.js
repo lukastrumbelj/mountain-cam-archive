@@ -129,6 +129,14 @@ try {
   $("#badge").replaceChildren(el("span", { className: `badge ${h.key}`, textContent: h.label }));
   const boxes = [];
   if (cam.notice) boxes.push(el("div", { className: "warn-box", textContent: `⚠ ${cam.notice}` }));
+  if (cam.auto_off) {
+    boxes.push(el("div", { className: "warn-box", textContent:
+      `⚠ Slika te kamere se ne spreminja od ${fmtDateTime(cam.frozen?.since || cam.auto_off.since)}, zato je redni zajem samodejno izklopljen. ` +
+      "Enkrat dnevno preverimo, ali kamera spet deluje; takrat se vrne med delujoče." }));
+  } else if (cam.frozen) {
+    boxes.push(el("div", { className: "warn-box", textContent:
+      `⚠ Slika se ne spreminja od ${fmtDateTime(cam.frozen.since)}. Kamera morda ne deluje.` }));
+  }
   if (cam.status === "error" && cam.error) {
     boxes.push(el("div", { className: "error-box", textContent: `Zadnji poskus ni uspel: ${cam.error}` }));
   }

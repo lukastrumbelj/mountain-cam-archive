@@ -71,3 +71,13 @@ input[type=range] { flex: 1; min-width: 160px; padding: 0; }
 .notice-tag { font-size: .8rem; color: #8a5d00; margin-top: 2px; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .notice-tag { color: #f0c05a; } }
 :root[data-theme="dark"] .notice-tag { color: #f0c05a; }
+
+/* faza23: razdelek "Kamere s težavami" */
+.problems { margin-top: 40px; padding-top: 8px; border-top: 2px solid var(--line); }
+.problems-title { margin-bottom: 4px; }
+.problem-group { margin: 18px 0 8px; font-size: 1rem; color: var(--gray); }
+.problem-line { font-size: .85rem; margin-top: 4px; overflow-wrap: anywhere; }
+.badge.frozen { color: var(--warn); }
+.badge.auto_off { color: var(--gray); }
+.problems .card .thumb { filter: grayscale(.6); opacity: .85; }
+.badge { white-space: nowrap; }

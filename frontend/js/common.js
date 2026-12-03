@@ -24,8 +24,10 @@ export function fmtDate(isoDate) {
 
 export const slotLabel = (slot) => slot.replace("-", ":");
 
-/** Stanje kamere: ok | stale | error | none */
+/** Stanje kamere: ok | stale | error | none | frozen | auto_off */
 export function health(cam) {
+  if (cam.auto_off) return { key: "auto_off", label: "Izklopljena" };
+  if (cam.frozen) return { key: "frozen", label: "Ne spreminja se" };
   if (cam.status === "error") return { key: "error", label: "Napaka" };
   if (!cam.last_success_utc) return { key: "none", label: "Ni podatkov" };
   const hours = (Date.now() - new Date(cam.last_success_utc).getTime()) / 3.6e6;

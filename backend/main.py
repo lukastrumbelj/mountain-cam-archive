@@ -19,6 +19,7 @@ from urllib.parse import urlparse
 
 from .capture.capture_manager import CaptureResult, capture_camera
 from . import fingerprint
+from .health import apply_health, is_probe_time
 from .config import load_config
 from .metadata import metadata_manager as mm
 from .storage.r2_storage import LocalStorage, R2Storage
@@ -126,20 +127,29 @@ def _store(cam, res, settings, storage, status, manual, fps=None):
     return {"id": cam.id, "ok": ok, "slot": slot, "error": err}
 
 
-def run_capture(cams, settings, storage, capture_fn=capture_camera, manual=False, only=None) -> list[dict]:
+def run_capture(cams, settings, storage, capture_fn=capture_camera, manual=False, only=None,
+                now=None) -> list[dict]:
     """Zajem poteka vzporedno (workers niti), shranjevanje po vrsti v glavni niti.
     Po max_runtime_minutes se čakanje prekine: nedokončane kamere so zabeležene kot napaka,
     status in že shranjene slike pa se vseeno zapišejo."""
     status = mm.load_status(storage)
     fps = _load_fps(storage)
-    report, todo = [], []
+    now = now or datetime.now(timezone.utc)
+    probe = manual or is_probe_time(settings, now)
+    report, todo, parked = [], [], []
     for cam in cams:
         if only and cam.id not in only:
             continue
         if not cam.active:
             mm.mark_inactive(status, cam)
             continue
+        if (status["cameras"].get(cam.id) or {}).get("auto_off") and not probe:
+            parked.append(cam.id)  # samodejno izklopljena: zajem samo ob preizkusnem terminu
+            continue
         todo.append(cam)
+    if parked:
+        print(f"Samodejno izklopljene (preverjanje samo ob {int(settings.get('probe_hour', 12)):02d}:00): "
+              f"{len(parked)}", flush=True)
 
     fn = _host_limited(capture_fn, int(settings.get("per_host", 2)),
                        browser_parallel=int(settings.get("browser_parallel", 3)))
@@ -171,6 +181,8 @@ def run_capture(cams, settings, storage, capture_fn=capture_camera, manual=False
     finally:
         ex.shutdown(wait=False, cancel_futures=True)
 
+    for cid in apply_health(status, fps, cams, settings, now):
+        print(f"Samodejno izklopljena (slika se ne spreminja): {cid}", flush=True)
     mm.save_status(storage, status, settings["retention_days"])
     _save_fps(storage, fps, cams, settings)
     order = {c.id: i for i, c in enumerate(cams)}
